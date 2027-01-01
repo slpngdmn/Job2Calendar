@@ -9,6 +9,12 @@ SUMMARY:Upper Division Assistant (Vacancy: 04)
 UID:teletalk-job-15835@job2calendar
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270120
+DESCRIPTION:Organization: Civil Surgeon Office\, Munshiganj(CSMUN)\nPublished: 2026-12-31\nDeadline: 2027-01-20\nApplication URL:\nhttp://csmun.teletalk.com.bd/\n\nJob Primary ID: 15901
+SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 02)
+UID:teletalk-job-15901@job2calendar
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270114
 DESCRIPTION:Organization: Anti-Corruption Commission(ACC)\nPublished: 2026-12-21\nDeadline: 2027-01-14\nApplication URL:\nhttps://acc.teletalk.com.bd/acc_2026/\n\nJob Primary ID: 15831
 SUMMARY:Office Support Staff (Vacancy: 10)
@@ -27,10 +33,10 @@ SUMMARY:Office Assistant Cum Computer Typist (Vacancy: 04)
 UID:teletalk-job-15661@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-DESCRIPTION:Organization: Office of the Chief Conservator of Forests(CCFFD)\nPublished: 2026-12-24\nDeadline: 2027-01-14\nApplication URL:\nhttps://ccffd.teletalk.com.bd/\n\nJob Primary ID: 15873
-SUMMARY:Office Support Staff (Vacancy: 220)
-UID:teletalk-job-15873@job2calendar
+DTSTART;VALUE=DATE:20270118
+DESCRIPTION:Organization: Chattogram Division (DIVCTG)\nPublished: 2027-01-04\nDeadline: 2027-01-18\nApplication URL:\nhttps://divctg.teletalk.com.bd/\n\nJob Primary ID: 15913
+SUMMARY:Office Support Staff (Vacancy: 08)
+UID:teletalk-job-15913@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270120
@@ -39,22 +45,22 @@ SUMMARY:Office Support Staff (Vacancy: 04)
 UID:teletalk-job-15847@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Organization: Health Engineering Department (HED)\nPublished: 2026-12-10\nDeadline: 2026-12-31\nApplication URL:\nhttps://hed.teletalk.com.bd/\n\nJob Primary ID: 15682
-SUMMARY:Office Assistant (Vacancy: 59)
-UID:teletalk-job-15682@job2calendar
+DTSTART;VALUE=DATE:20270114
+DESCRIPTION:Organization: Office of the Chief Conservator of Forests(CCFFD)\nPublished: 2026-12-24\nDeadline: 2027-01-14\nApplication URL:\nhttps://ccffd.teletalk.com.bd/\n\nJob Primary ID: 15873
+SUMMARY:Office Support Staff (Vacancy: 220)
+UID:teletalk-job-15873@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+DESCRIPTION:Organization: Bangladesh Parjatan Corporation(PARJATAN)\nPublished: 2026-12-31\nDeadline: 2027-01-21\nApplication URL:\nhttps://parjatan.teletalk.com.bd/\n\nJob Primary ID: 15898
+SUMMARY:Junior Accounts Assistant cum-Cashier (Vacancy: 05)
+UID:teletalk-job-15898@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270111
 DESCRIPTION:Organization: Bangladesh Rice Research Institute (BRRI)\nPublished: 2026-12-15\nDeadline: 2027-01-11\nApplication URL:\nhttp://brri.teletalk.com.bd/\n\nJob Primary ID: 15773
 SUMMARY:Office Sohayok (MLSS) (Vacancy: 03)
 UID:teletalk-job-15773@job2calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Organization: Anti-Corruption Commission(ACC)\nPublished: 2026-12-09\nDeadline: 2026-12-31\nApplication URL:\nhttps://acc.teletalk.com.bd/acc_2026/\n\nJob Primary ID: 15652
-SUMMARY:Data Entry/Control Operator (Vacancy: 120)
-UID:teletalk-job-15652@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270119
@@ -81,12 +87,6 @@ SUMMARY:Field Supervisor (Vacancy: 25)
 UID:teletalk-job-15881@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Organization: Civil Surgeon Office\, Jashore(CSJASHORE)\nPublished: 2026-12-17\nDeadline: 2026-12-31\nApplication URL:\nhttp://csjashore.teletalk.com.bd/\n\nJob Primary ID: 15825
-SUMMARY:Store Keeper (Vacancy: 07)
-UID:teletalk-job-15825@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270117
 DESCRIPTION:Organization: Feni Distric (DCFENI)\nPublished: 2026-12-08\nDeadline: 2027-01-17\nApplication URL:\nhttp://dcfeni.teletalk.com.bd/dcfeni202608/\n\nJob Primary ID: 15638
 SUMMARY:Office Assistant Cum Computer Typist (Vacancy: 04)
@@ -111,34 +111,16 @@ SUMMARY:Office Assistant Cum-Computer Typist (Vacancy: 122)
 UID:teletalk-job-15776@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Organization: Bangladesh Bureau of Statistics(BBS)\nPublished: 2026-12-17\nDeadline: 2026-12-31\nApplication URL:\nhttps://bbs.teletalk.com.bd/\n\nJob Primary ID: 15797
-SUMMARY:Office Sohayok (Vacancy: 16)
-UID:teletalk-job-15797@job2calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Organization: Directorate of Madrasha Education(DME)\nPublished: 2026-12-10\nDeadline: 2026-12-31\nApplication URL:\nhttps://dme.teletalk.com.bd/dme_2026/\n\nJob Primary ID: 15676
-SUMMARY:Office Support Staff (Vacancy: 02)
-UID:teletalk-job-15676@job2calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270120
-DESCRIPTION:Organization: Dhaka South City Corporation (DSCC)\nPublished: 2026-12-30\nDeadline: 2027-01-20\nApplication URL:\nhttps://dscc.teletalk.com.bd/\n\nJob Primary ID: 15888
-SUMMARY:License and Advertisement Supervisor (Vacancy: 10)
-UID:teletalk-job-15888@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270111
 DESCRIPTION:Organization: Bangladesh Rice Research Institute (BRRI)\nPublished: 2026-12-15\nDeadline: 2027-01-11\nApplication URL:\nhttp://brri.teletalk.com.bd/\n\nJob Primary ID: 15767
 SUMMARY:Office Assistant cum Computer Typist (LDA cum Typist) (Vacancy: 04)
 UID:teletalk-job-15767@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Organization: Bangladesh Bureau of Statistics(BBS)\nPublished: 2026-12-17\nDeadline: 2026-12-31\nApplication URL:\nhttps://bbs.teletalk.com.bd/\n\nJob Primary ID: 15793
-SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 21)
-UID:teletalk-job-15793@job2calendar
+DTSTART;VALUE=DATE:20270120
+DESCRIPTION:Organization: Dhaka South City Corporation (DSCC)\nPublished: 2026-12-30\nDeadline: 2027-01-20\nApplication URL:\nhttps://dscc.teletalk.com.bd/\n\nJob Primary ID: 15888
+SUMMARY:License and Advertisement Supervisor (Vacancy: 10)
+UID:teletalk-job-15888@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270119
@@ -159,12 +141,6 @@ SUMMARY:Assistant Teacher (Mathematics) (Vacancy: 02)
 UID:teletalk-job-15733@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Organization: Civil Surgeon Office\, Jashore(CSJASHORE)\nPublished: 2026-12-17\nDeadline: 2026-12-31\nApplication URL:\nhttp://csjashore.teletalk.com.bd/\n\nJob Primary ID: 15824
-SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 06)
-UID:teletalk-job-15824@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270112
 DESCRIPTION:Organization: Department of Public Health Engineering (DPHE)\nPublished: 2026-12-13\nDeadline: 2027-01-12\nApplication URL:\nhttps://dphe.teletalk.com.bd/\n\nJob Primary ID: 15663
 SUMMARY:Upper Division Assistant (Vacancy: 21)
@@ -175,6 +151,12 @@ DTSTART;VALUE=DATE:20270114
 DESCRIPTION:Organization: Deputy Commissioner Office\, Noakhali (DCNOAKHALI)\nPublished: 2026-12-15\nDeadline: 2027-01-14\nApplication URL:\nhttp://dcnoakhali.teletalk.com.bd/\n\nJob Primary ID: 15688
 SUMMARY:Office Assistant- Cum- Computer Typist (Vacancy: 04)
 UID:teletalk-job-15688@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270118
+DESCRIPTION:Organization: Chattogram Division (DIVCTG)\nPublished: 2027-01-04\nDeadline: 2027-01-18\nApplication URL:\nhttps://divctg.teletalk.com.bd/\n\nJob Primary ID: 15911
+SUMMARY:Data Entry Control Operator (Vacancy: 03)
+UID:teletalk-job-15911@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270120
@@ -195,16 +177,28 @@ SUMMARY:Work Assistant (Vacancy: 27)
 UID:teletalk-job-15896@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Organization: Health Engineering Department (HED)\nPublished: 2026-12-10\nDeadline: 2026-12-31\nApplication URL:\nhttps://hed.teletalk.com.bd/\n\nJob Primary ID: 15680
-SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 42)
-UID:teletalk-job-15680@job2calendar
+DTSTART;VALUE=DATE:20270131
+DESCRIPTION:Organization: Directorate of Government Accommodation(DGA)\nPublished: 2026-12-31\nDeadline: 2027-01-31\nApplication URL:\nhttps://dga.teletalk.com.bd/\n\nJob Primary ID: 15906
+SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 33)
+UID:teletalk-job-15906@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270120
 DESCRIPTION:Organization: Dhaka South City Corporation (DSCC)\nPublished: 2026-12-30\nDeadline: 2027-01-20\nApplication URL:\nhttps://dscc.teletalk.com.bd/\n\nJob Primary ID: 15892
 SUMMARY:Office Assistant Cum-Computer Typist (Vacancy: 40)
 UID:teletalk-job-15892@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270120
+DESCRIPTION:Organization: Civil Surgeon Office\, Munshiganj(CSMUN)\nPublished: 2026-12-31\nDeadline: 2027-01-20\nApplication URL:\nhttp://csmun.teletalk.com.bd/\n\nJob Primary ID: 15902
+SUMMARY:Store Keeper (Vacancy: 04)
+UID:teletalk-job-15902@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270131
+DESCRIPTION:Organization: Directorate of Government Accommodation(DGA)\nPublished: 2026-12-31\nDeadline: 2027-01-31\nApplication URL:\nhttps://dga.teletalk.com.bd/\n\nJob Primary ID: 15909
+SUMMARY:Office Support Staff (Vacancy: 16)
+UID:teletalk-job-15909@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270119
@@ -219,16 +213,16 @@ SUMMARY:Revenue Supervisor (Vacancy: 27)
 UID:teletalk-job-15887@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270127
-DESCRIPTION:Organization: Mosque Based Child and Mass Literacy Program( MBCMLP)\nPublished: 2026-12-28\nDeadline: 2027-01-27\nApplication URL:\nhttps://mbcmlp.teletalk.com.bd/\n\nJob Primary ID: 15883
-SUMMARY:Computer Typist-cum-Office Assistant (Vacancy: 11)
-UID:teletalk-job-15883@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270106
 DESCRIPTION:Organization: Geological Survey of Bangladesh (GSB)\nPublished: 2026-12-17\nDeadline: 2027-01-06\nApplication URL:\nhttps://gsb.teletalk.com.bd/\n\nJob Primary ID: 15802
 SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 04)
 UID:teletalk-job-15802@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270127
+DESCRIPTION:Organization: Mosque Based Child and Mass Literacy Program( MBCMLP)\nPublished: 2026-12-28\nDeadline: 2027-01-27\nApplication URL:\nhttps://mbcmlp.teletalk.com.bd/\n\nJob Primary ID: 15883
+SUMMARY:Computer Typist-cum-Office Assistant (Vacancy: 11)
+UID:teletalk-job-15883@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270127
@@ -241,6 +235,12 @@ DTSTART;VALUE=DATE:20270114
 DESCRIPTION:Organization: Local Government Engineering Department (LGED)\nPublished: 2026-12-15\nDeadline: 2027-01-14\nApplication URL:\nhttp://lged.teletalk.com.bd/\n\nJob Primary ID: 15753
 SUMMARY:Upper Division Assistant (Vacancy: 20)
 UID:teletalk-job-15753@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270118
+DESCRIPTION:Organization: Chattogram Division (DIVCTG)\nPublished: 2027-01-04\nDeadline: 2027-01-18\nApplication URL:\nhttps://divctg.teletalk.com.bd/\n\nJob Primary ID: 15910
+SUMMARY:Office Assistant cum Computer Typist (Vacancy: 05)
+UID:teletalk-job-15910@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270108
