@@ -3,16 +3,22 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 CALSCALE:GEORGIAN
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270119
-DESCRIPTION:Organization: Customs Intelligence & Investigation Directorate(CIID)\nPublished: 2026-12-21\nDeadline: 2027-01-19\nApplication URL:\nhttps://ciid.teletalk.com.bd/\n\nJob Primary ID: 15835
-SUMMARY:Upper Division Assistant (Vacancy: 04)
-UID:teletalk-job-15835@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270120
 DESCRIPTION:Organization: Civil Surgeon Office\, Munshiganj(CSMUN)\nPublished: 2026-12-31\nDeadline: 2027-01-20\nApplication URL:\nhttp://csmun.teletalk.com.bd/\n\nJob Primary ID: 15901
 SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 02)
 UID:teletalk-job-15901@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270106
+DESCRIPTION:Organization: Geological Survey of Bangladesh (GSB)\nPublished: 2026-12-17\nDeadline: 2027-01-06\nApplication URL:\nhttps://gsb.teletalk.com.bd/\n\nJob Primary ID: 15814
+SUMMARY:Office Support Staff (Vacancy: 07)
+UID:teletalk-job-15814@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270119
+DESCRIPTION:Organization: Customs Intelligence & Investigation Directorate(CIID)\nPublished: 2026-12-21\nDeadline: 2027-01-19\nApplication URL:\nhttps://ciid.teletalk.com.bd/\n\nJob Primary ID: 15835
+SUMMARY:Upper Division Assistant (Vacancy: 04)
+UID:teletalk-job-15835@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270114
@@ -39,16 +45,16 @@ SUMMARY:Office Support Staff (Vacancy: 08)
 UID:teletalk-job-15913@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270120
-DESCRIPTION:Organization: Directorate of July Mass Uprising(DJMU)\nPublished: 2026-12-20\nDeadline: 2027-01-20\nApplication URL:\nhttps://djmu.teletalk.com.bd/\n\nJob Primary ID: 15847
-SUMMARY:Office Support Staff (Vacancy: 04)
-UID:teletalk-job-15847@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270114
 DESCRIPTION:Organization: Office of the Chief Conservator of Forests(CCFFD)\nPublished: 2026-12-24\nDeadline: 2027-01-14\nApplication URL:\nhttps://ccffd.teletalk.com.bd/\n\nJob Primary ID: 15873
 SUMMARY:Office Support Staff (Vacancy: 220)
 UID:teletalk-job-15873@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270120
+DESCRIPTION:Organization: Directorate of July Mass Uprising(DJMU)\nPublished: 2026-12-20\nDeadline: 2027-01-20\nApplication URL:\nhttps://djmu.teletalk.com.bd/\n\nJob Primary ID: 15847
+SUMMARY:Office Support Staff (Vacancy: 04)
+UID:teletalk-job-15847@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
@@ -111,16 +117,16 @@ SUMMARY:Office Assistant Cum-Computer Typist (Vacancy: 122)
 UID:teletalk-job-15776@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270111
-DESCRIPTION:Organization: Bangladesh Rice Research Institute (BRRI)\nPublished: 2026-12-15\nDeadline: 2027-01-11\nApplication URL:\nhttp://brri.teletalk.com.bd/\n\nJob Primary ID: 15767
-SUMMARY:Office Assistant cum Computer Typist (LDA cum Typist) (Vacancy: 04)
-UID:teletalk-job-15767@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270120
 DESCRIPTION:Organization: Dhaka South City Corporation (DSCC)\nPublished: 2026-12-30\nDeadline: 2027-01-20\nApplication URL:\nhttps://dscc.teletalk.com.bd/\n\nJob Primary ID: 15888
 SUMMARY:License and Advertisement Supervisor (Vacancy: 10)
 UID:teletalk-job-15888@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270111
+DESCRIPTION:Organization: Bangladesh Rice Research Institute (BRRI)\nPublished: 2026-12-15\nDeadline: 2027-01-11\nApplication URL:\nhttp://brri.teletalk.com.bd/\n\nJob Primary ID: 15767
+SUMMARY:Office Assistant cum Computer Typist (LDA cum Typist) (Vacancy: 04)
+UID:teletalk-job-15767@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270119
@@ -195,12 +201,6 @@ SUMMARY:Store Keeper (Vacancy: 04)
 UID:teletalk-job-15902@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270131
-DESCRIPTION:Organization: Directorate of Government Accommodation(DGA)\nPublished: 2026-12-31\nDeadline: 2027-01-31\nApplication URL:\nhttps://dga.teletalk.com.bd/\n\nJob Primary ID: 15909
-SUMMARY:Office Support Staff (Vacancy: 16)
-UID:teletalk-job-15909@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270119
 DESCRIPTION:Organization: Magura District (DCMAGURA)\nPublished: 2026-12-20\nDeadline: 2027-01-19\nApplication URL:\nhttps://dcmagura.teletalk.com.bd/\n\nJob Primary ID: 15832
 SUMMARY:Office Shohayok (Vacancy: 06)
@@ -213,16 +213,16 @@ SUMMARY:Revenue Supervisor (Vacancy: 27)
 UID:teletalk-job-15887@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270106
-DESCRIPTION:Organization: Geological Survey of Bangladesh (GSB)\nPublished: 2026-12-17\nDeadline: 2027-01-06\nApplication URL:\nhttps://gsb.teletalk.com.bd/\n\nJob Primary ID: 15802
-SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 04)
-UID:teletalk-job-15802@job2calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:Organization: Mosque Based Child and Mass Literacy Program( MBCMLP)\nPublished: 2026-12-28\nDeadline: 2027-01-27\nApplication URL:\nhttps://mbcmlp.teletalk.com.bd/\n\nJob Primary ID: 15883
 SUMMARY:Computer Typist-cum-Office Assistant (Vacancy: 11)
 UID:teletalk-job-15883@job2calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270106
+DESCRIPTION:Organization: Geological Survey of Bangladesh (GSB)\nPublished: 2026-12-17\nDeadline: 2027-01-06\nApplication URL:\nhttps://gsb.teletalk.com.bd/\n\nJob Primary ID: 15802
+SUMMARY:Office Assistant-cum-Computer Typist (Vacancy: 04)
+UID:teletalk-job-15802@job2calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270127
@@ -261,9 +261,9 @@ SUMMARY:Upper Division Assistant (Vacancy: 02)
 UID:teletalk-job-15844@job2calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270106
-DESCRIPTION:Organization: Geological Survey of Bangladesh (GSB)\nPublished: 2026-12-17\nDeadline: 2027-01-06\nApplication URL:\nhttps://gsb.teletalk.com.bd/\n\nJob Primary ID: 15814
-SUMMARY:Office Support Staff (Vacancy: 07)
-UID:teletalk-job-15814@job2calendar
+DTSTART;VALUE=DATE:20270131
+DESCRIPTION:Organization: Directorate of Government Accommodation(DGA)\nPublished: 2026-12-31\nDeadline: 2027-01-31\nApplication URL:\nhttps://dga.teletalk.com.bd/\n\nJob Primary ID: 15909
+SUMMARY:Office Support Staff (Vacancy: 16)
+UID:teletalk-job-15909@job2calendar
 END:VEVENT
 END:VCALENDAR
